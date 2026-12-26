@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#210912">
+    <title>100 Days With You, Sonia 💗</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="pardesiya">
+    <div class="grain"></div>
+    <div id="hearts" aria-hidden="true"></div>
+    <header class="topbar"><a class="brand" href="#" aria-label="Home"><span>♡</span> A little forever</a>
+        <div class="top-actions"><span class="day-pill">100 DAYS · ONE LOVE</span><button id="musicToggle"
+                class="music-toggle" aria-label="Open song selection" aria-expanded="false"
+                aria-controls="musicDrawer"><span class="music-note">♫</span><span
+                    class="music-label">Music</span></button></div>
+    </header>
+    <div id="musicDrawer" class="music-drawer glass" aria-hidden="true">
+        <div class="music-drawer-head">
+            <div><span class="mini-label">OUR LITTLE SOUNDTRACK</span>
+                <h2>Choose our song <em>♡</em></h2>
+            </div><button id="closeMusic" class="close-music" aria-label="Close song selection">×</button>
+        </div>
+        <div class="song-options">
+            <button class="song-choice selected" data-song="pardesiya"><span
+                    class="song-icon">♫</span><span><b>Pardesiya</b><small>deep rose · warm
+                        hearts</small></span><i>♡</i></button>
+            <button class="song-choice" data-song="sitaare"><span
+                    class="song-icon">✧</span><span><b>Sitaare</b><small>midnight lavender ·
+                        stardust</small></span><i>♡</i></button>
+            <button class="song-choice" data-song="baby"><span class="song-icon">♥</span><span><b>Be My
+                        Baby</b><small>rose gold · old-school love</small></span><i>♡</i></button>
+        </div>
+        <div class="player-line"><button id="playBtn" class="round-play" aria-label="Play or pause">▶</button>
+            <div class="track"><b id="trackName">Pardesiya</b><span id="playStatus">Our little soundtrack</span></div>
+            <label class="volume">♪ <input id="volume" type="range" min="0" max="1" step=".01" value=".7"
+                    aria-label="Volume"></label>
+        </div>
+        <p class="music-note-small">Your song and its colours will follow you through every page. 💗</p>
+    </div>
+
+    <main>
+        <section class="screen active" id="welcome">
+            <div class="welcome-wrap">
+                <div class="eyebrow"><span>✦</span> a little surprise, made with love <span>✦</span></div>
+                <div class="hero-heart">♡</div>
+                <h1>100 days of <em>us.</em></h1>
+                <p class="hero-sub">And a lifetime of little moments still waiting for us.</p>
+                <div class="lock-card">
+                    <div class="lock-mark">✧</div>
+                    <h2>Only for my Sonia</h2>
+                    <p>Enter our little secret to unlock your surprise.</p>
+                    <form id="passwordForm">
+                        <div class="password-field"><input id="password" type="password"
+                                placeholder="Our little secret…" autocomplete="off" aria-label="Password"><button
+                                type="button" id="revealPass" aria-label="Show password">◉</button></div><button
+                            class="primary-btn" type="submit">Unlock my heart <span>♡</span></button>
+                    </form>
+                    <p id="wrongMessage" class="wrong-message" aria-live="polite"></p><small class="tiny-note">A tiny
+                        key to a very big love.</small>
+                </div>
+                <div class="scroll-hint">made with all my love <span>↓</span></div>
+            </div>
+        </section>
+        <section class="screen" id="question">
+            <div class="center-stage">
+                <div class="eyebrow">one very important question…</div>
+                <div class="question-flower">❀</div>
+                <h2 class="question-title">Do You Love<br><em>Me Sonia!?</em></h2>
+                <p class="soft-copy">Choose carefully, my favourite human. 🥺</p>
+                <div class="answer-buttons"><button id="yesBtn" class="primary-btn big">YES, OF COURSE!
+                        💗</button><button id="noBtn" class="no-btn">No 🙈</button></div>
+                <p class="tiny-note">P.S. I am already smiling.</p>
+            </div>
+        </section>
+        <section class="screen" id="letter">
+            <div class="letter-page">
+                <div class="eyebrow">a letter from my heart to yours</div>
+                <div class="envelope-icon">💌</div>
+                <h2>For my <em>favourite person.</em></h2><button id="openLetter" class="primary-btn">Open your letter
+                    <span>♡</span></button>
+                <article id="letterPaper" class="paper hidden">
+                    <div class="paper-top">♡ &nbsp; a little note for you &nbsp; ♡</div>
+                    <div class="letter-copy">
+                        <p>Dear Sonia babyy!!</p>
+                        <p>Today is our 100th day anniversary of our relationship. We both had many beautiful moments
+                            and some serious moments too! Lets create more beautiful moments together in coming days! As
+                            for now I made you some little surprise just for you!! 💗❤️</p>
+                        <p>I want to thank you very much for coming in my life! ❤️ You coming in my life was very big
+                            blessing! I still remember the first text i had with you, and honestly I was very scared
+                            that day 🫠 Because that was the first time I had talked with you! But i am very glad that
+                            just a simple text with you made us very close! And now you are my girlfriend!!! ❤️💗 And
+                            you will be my future wife as well!! 💗💕</p>
+                        <p>We had many ups and downs in our relationship between us! Honey i love you very much!! 💗😚
+                            No matter what I am not going to leave you!! You were mine, You are mine and you will always
+                            be mine!! 🌷🫶 We might still have our ups and downs but let's make sure that we will never
+                            leave eachother!! 💗</p>
+                        <p>I genuinely never thought that I will get such an amazing and obviously such beautiful and
+                            caring women in my life!! I really never imagined it!! 💗🫂</p>
+                        <p>That being said I love you veryyyy muchhhh Soniaaaa!!!!! I love till eternity!!!! 😚💕❤️💗
+                        </p>
+                        <p class="letter-sign">Forever yours,<br><span>Atharva. ❤️🫶</span></p>
+                    </div>
+                </article><button id="toMemories" class="next-btn hidden">Walk down memory lane <span>→</span></button>
+            </div>
+        </section>
+        <section class="screen" id="memories">
+            <div class="section-heading">
+                <div class="eyebrow">little moments, forever treasures</div>
+                <h2>Our <em>Memory Lane</em></h2>
+                <p>Every little thing became special because it had a little bit of us in it.</p>
+            </div>
+            <div class="timeline">
+                <article class="memory-card">
+                    <div class="memory-date">18 APRIL 2026</div>
+                    <div class="memory-image chat-image"><img src="assets/images/1000190175.jpg"
+                            alt="Our first conversation screenshot" loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">01 · THE BEGINNING</span>
+                        <h3>One little hello.</h3>
+                        <p>One simple message started a story I never wanted to end.</p>
+                    </div>
+                </article>
+                <article class="memory-card reverse">
+                    <div class="memory-date">OUR FIRST PICTURES</div>
+                    <div class="memory-image photo-pair"><img src="assets/images/1000183761.jpg"
+                            alt="One of our first pictures together" loading="lazy"><img
+                            src="assets/images/1000183716.jpg" alt="Another early memory together" loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">02 · THE FIRST FRAMES</span>
+                        <h3>The first of so many.</h3>
+                        <p>The first pictures of us… little did we know how many beautiful memories were waiting ahead.
+                        </p>
+                    </div>
+                </article>
+                <article class="memory-card">
+                    <div class="memory-date">12 JUNE 2026</div>
+                    <div class="memory-image"><img src="assets/images/1000166955.jpg" alt="A little chocolate memory"
+                            loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">03 · A SWEET LITTLE SURPRISE</span>
+                        <h3>Chocolate for my sweetest girl.</h3>
+                        <p>My first little chocolate surprise for the sweetest girl in my world.</p>
+                    </div>
+                </article>
+                <article class="memory-card reverse">
+                    <div class="memory-date">OUR LITTLE ADVENTURES</div>
+                    <div class="memory-image"><img src="assets/images/1000103293.jpg" alt="Our memorable ride vehicle"
+                            loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">04 · EVERY LITTLE RIDE</span>
+                        <h3>Our favourite journeys.</h3>
+                        <p>It was never about the destination. It was always about who was sitting beside me.</p>
+                    </div>
+                </article>
+                <article class="memory-card">
+                    <div class="memory-date">A PIECE OF HER HEART</div>
+                    <div class="memory-image poem-image"><img src="assets/images/1000167841.jpg"
+                            alt="Sonia's poem to her mom" loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">05 · HER BEAUTIFUL HEART</span>
+                        <h3>Words that mean so much.</h3>
+                        <p>A little glimpse of the beautiful heart I fell in love with.</p>
+                    </div>
+                </article>
+                <article class="memory-card reverse">
+                    <div class="memory-date">A LOVE THAT STAYS</div>
+                    <div class="memory-image"><img src="assets/images/1000196035.jpg" alt="A cherished family memory"
+                            loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">06 · FOREVER IN HER HEART</span>
+                        <h3>A love that never leaves.</h3>
+                        <p>Some people leave this world, but never leave our hearts. Your love for her will always be
+                            beautiful.</p>
+                    </div>
+                </article>
+                <article class="memory-card proposal">
+                    <div class="memory-date">25 SEPTEMBER 2026</div>
+                    <div class="memory-image"><img src="assets/images/1000186754.jpg" alt="A special day together"
+                            loading="lazy"></div>
+                    <div class="memory-text"><span class="memory-number">07 · THE DAY WE CHOSE US</span>
+                        <h3>And then, it became us.</h3>
+                        <p>A date I'll always keep close to my heart. ❤️</p>
+                    </div>
+                </article>
+            </div><button id="toGallery" class="primary-btn section-next">A little more of us <span>♡</span></button>
+        </section>
+        <section class="screen gallery-screen" id="gallery">
+            <div class="gallery-backdrop"></div>
+            <div class="gallery-content">
+                <div class="eyebrow">my favourite view will always be you</div>
+                <h2>Just <em>the two of us.</em></h2>
+                <p class="gallery-intro">A hundred days, a thousand smiles, and photographs I'll keep coming back to.
+                </p>
+                <div class="gallery-grid" id="galleryGrid"></div>
+                <div class="gallery-footnote">Every picture holds a little piece of my heart. <span>♡</span></div>
+                <button id="toFinal" class="primary-btn section-next">One last little thing… <span>♡</span></button>
+            </div>
+        </section>
+        <section class="screen final-screen" id="final">
+            <div class="final-glow"></div>
+            <div class="final-content">
+                <div class="eyebrow">and if you remember just one thing…</div>
+                <div class="final-heart">♡</div>
+                <h2>💗❤️💗 To my future wife<br><em>Soniaaaa!!</em> 💗❤️💗</h2>
+                <article class="final-letter">
+                    <p>Honey i hope you liked my little surprise this was just made for you!! ❤️ I hope you are smiling
+                        and happy! Because when you smile and laugh i immediately melt down!! 🥹🫠</p>
+                    <p>Let's get successfull together so that we can get married together! 💗💕 And ofcourse if you want
+                        kids we can have them too!!! Especially our daughter who will be reborn as your grandmother!!
+                        🫶❤️ <span class="cute-quote">"Did shee kickkedd????"<br>"Yesss sheeee diddd!!!"</span></p>
+                    <p>I know this is little surprise for you! 💗 Thank you so much for coming in my life Babyy!! I
+                        really love having you by my side!! 🫶❤️🫠</p>
+                    <p>Let's create even more bond of our together!! I want to do everything with you!! I love when you
+                        are smiling and laughing always!! 💗💕 You are really the best person! 🥹🫶❤️</p>
+                    <p class="last-love">💗💗 I love you Soniaaaa!!! 💗💗<br>❤️❤️ Muahhhhhhh!!! 😚😚❤️❤️</p>
+                    <div class="signature">Your caring gentleman ~<br><b>Atharva 💗🫶</b><br>Bol bachan 😁💙<br>Aryan
+                        ❤️🫠<br>Hanu 💗😚</div>
+                </article>
+                <div class="forever-line">100 days down <span>·</span> forever to go</div>
+                <div class="end-hearts">♡ &nbsp; ♡ &nbsp; ♡</div><button id="replay" class="replay-btn">Relive our
+                    little story ↺</button>
+            </div>
+        </section>
+    </main>
+    <div id="lightbox" class="lightbox" aria-hidden="true"><button id="closeLightbox" aria-label="Close">×</button><img
+            id="lightboxImg" alt="Expanded memory">
+        <p id="lightboxCaption"></p>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
